@@ -3,7 +3,7 @@
   "name": "untitled-effect-asset",
   "kind": "effect_asset",
   "assetVersion": "7.1.0.95",
-  "updatedAt": "2026-11-28T09:52:46.847397+00:00",
+  "updatedAt": "2026-12-08T03:51:28.652312+09:00",
   "bundleCount": 11,
   "fileCount": 463,
   "totalBytes": 35123188,
@@ -785,28 +785,31 @@
       "height": 256
     },
     {
-      "path": "gacha_obtain_prize/rarity_birthday_h72.png",
+      "path": "gacha_obtain_prize/rarity_birthday_h72-2.png",
       "bundleName": "effect_asset/gacha_obtain_prize",
       "sha256": "f445682094400c64455f1301f8f21a053faee8e59eee7be77d40465472f3fb42",
       "size": 4969,
       "width": 72,
-      "height": 67
+      "height": 67,
+      "sourceName": "rarity_birthday_h72"
     },
     {
-      "path": "gacha_obtain_prize/tex_gacha_card_r4_line.png",
+      "path": "gacha_obtain_prize/tex_gacha_card_r4_line-2.png",
       "bundleName": "effect_asset/gacha_obtain_prize",
       "sha256": "a90024a19fa31a7406e459c2ccc3c7bb2237c37d1c1b453a8dacc18680ebffca",
       "size": 1191,
       "width": 1939,
-      "height": 9
+      "height": 9,
+      "sourceName": "tex_gacha_card_r4_line"
     },
     {
-      "path": "gacha_obtain_prize/tex_sekai_common_v2_02.png",
+      "path": "gacha_obtain_prize/tex_sekai_common_v2_02-2.png",
       "bundleName": "effect_asset/gacha_obtain_prize",
       "sha256": "a8750696d7ece9fa13b7eb0af12fa70dd4b6c1e23e2207d9f09ece6551e7a138",
       "size": 57206,
       "width": 499,
-      "height": 466
+      "height": 466,
+      "sourceName": "tex_sekai_common_v2_02"
     },
     {
       "path": "gacha_obtain_prize/tex_gacha_card_r4_tex.png",
@@ -817,12 +820,13 @@
       "height": 585
     },
     {
-      "path": "gacha_obtain_prize/tex_gacha_birthday_01.png",
+      "path": "gacha_obtain_prize/tex_gacha_birthday_01-2.png",
       "bundleName": "effect_asset/gacha_obtain_prize",
       "sha256": "93448cb314fff865a47577efa4547648919f801c21b6d393b3077fa4b95699cf",
       "size": 5995,
       "width": 72,
-      "height": 67
+      "height": 67,
+      "sourceName": "tex_gacha_birthday_01"
     },
     {
       "path": "gacha_obtain_prize/tex_gacha_card_r4_mask02.png",
@@ -849,12 +853,13 @@
       "height": 128
     },
     {
-      "path": "gacha_obtain_prize/tex_gacha_circle_03.png",
+      "path": "gacha_obtain_prize/tex_gacha_circle_03-2.png",
       "bundleName": "effect_asset/gacha_obtain_prize",
       "sha256": "6d391b326047cda7d18c632691791f606f4c4c89557fff1beab41c3f5a7cc878",
       "size": 77724,
       "width": 458,
-      "height": 458
+      "height": 458,
+      "sourceName": "tex_gacha_circle_03"
     },
     {
       "path": "gacha_obtain_prize/tex_gacha_card_r4_mask01-2.png",
@@ -961,12 +966,13 @@
       "height": 256
     },
     {
-      "path": "gacha_obtain_prize/CommonGlow.png",
+      "path": "gacha_obtain_prize/CommonGlow-2.png",
       "bundleName": "effect_asset/gacha_obtain_prize",
       "sha256": "2c71163409b0ad997fb1190d11ab066740bfc88d8334277418493cc52ebdba3d",
       "size": 25390,
       "width": 256,
-      "height": 256
+      "height": 256,
+      "sourceName": "CommonGlow"
     },
     {
       "path": "gacha_obtain_prize/FOT-RodinNTLGPro-EB SDF_Base Atlas.png",
@@ -1001,12 +1007,13 @@
       "height": 72
     },
     {
-      "path": "gacha_obtain_prize/tex_gacha_birthday_01-2.png",
+      "path": "gacha_obtain_prize/tex_gacha_birthday_01.png",
       "bundleName": "effect_asset/gacha_obtain_prize",
       "sha256": "663fefa08683fb8f11b71cd2b00c4acb12e5deb88657ee156e8f956f55795844",
       "size": 5992,
       "width": 72,
-      "height": 70
+      "height": 70,
+      "sourceName": "tex_gacha_birthday_01-2"
     },
     {
       "path": "gacha_obtain_prize/tex_live_baloon 1.png",
@@ -1097,12 +1104,13 @@
       "height": 225
     },
     {
-      "path": "gacha_obtain_prize/tex_gacha_card_r4_line-2.png",
+      "path": "gacha_obtain_prize/tex_gacha_card_r4_line.png",
       "bundleName": "effect_asset/gacha_obtain_prize",
       "sha256": "7c114056cd2f2232e99cfccc830128bfadf512144116a9a5bc3c2db54d51dee5",
       "size": 4506,
       "width": 2048,
-      "height": 68
+      "height": 68,
+      "sourceName": "tex_gacha_card_r4_line-2"
     },
     {
       "path": "gacha_obtain_prize/GachaSphereTex02.png",
@@ -1113,20 +1121,22 @@
       "height": 1024
     },
     {
-      "path": "gacha_obtain_prize/tex_gacha_pattern_01.png",
+      "path": "gacha_obtain_prize/tex_gacha_pattern_01-2.png",
       "bundleName": "effect_asset/gacha_obtain_prize",
       "sha256": "3bc42206de4df0907c5d8e848f6edff86c9ecc0868bc8642f0be45ae3cae54d0",
       "size": 839187,
       "width": 2048,
-      "height": 1269
+      "height": 1269,
+      "sourceName": "tex_gacha_pattern_01"
     },
     {
-      "path": "gacha_obtain_prize/tex_gacha_pattern_01-2.png",
+      "path": "gacha_obtain_prize/tex_gacha_pattern_01.png",
       "bundleName": "effect_asset/gacha_obtain_prize",
       "sha256": "cec42b1702f184ee90e5e07439d82b89b2d50e811602701207a23e772c4a7359",
       "size": 835296,
       "width": 2048,
-      "height": 1269
+      "height": 1269,
+      "sourceName": "tex_gacha_pattern_01-2"
     },
     {
       "path": "gacha_obtain_prize/CommonTriangle4.png",
@@ -1273,12 +1283,13 @@
       "height": 254
     },
     {
-      "path": "gacha_obtain_prize/tex_gacha_rarity_01.png",
+      "path": "gacha_obtain_prize/tex_gacha_rarity_01-2.png",
       "bundleName": "effect_asset/gacha_obtain_prize",
       "sha256": "458e60c418476d188492d5c81be2fd65bd0296c3f6cbc5ed516cdfd6a88585d8",
       "size": 4566,
       "width": 72,
-      "height": 70
+      "height": 70,
+      "sourceName": "tex_gacha_rarity_01"
     },
     {
       "path": "gacha_obtain_prize/tex_gacha_common_01.png",
@@ -1289,12 +1300,13 @@
       "height": 512
     },
     {
-      "path": "gacha_obtain_prize/rarity_birthday_h72-2.png",
+      "path": "gacha_obtain_prize/rarity_birthday_h72.png",
       "bundleName": "effect_asset/gacha_obtain_prize",
       "sha256": "70f2333c6433f2b354472facd7dd3ae19dcb0b790a4c306bd260b5a104463a46",
       "size": 4990,
       "width": 72,
-      "height": 72
+      "height": 72,
+      "sourceName": "rarity_birthday_h72-2"
     },
     {
       "path": "gacha_obtain_prize/tex_gacha_new_01-2.png",
@@ -1369,28 +1381,31 @@
       "height": 128
     },
     {
-      "path": "gacha_obtain_prize/tex_gacha_rarity_01-2.png",
+      "path": "gacha_obtain_prize/tex_gacha_rarity_01.png",
       "bundleName": "effect_asset/gacha_obtain_prize",
       "sha256": "a5d984734386d21a3190295ba2b4318e0eb86908c7a4e0a8c66fa715b0def7f0",
       "size": 4391,
       "width": 72,
-      "height": 70
+      "height": 70,
+      "sourceName": "tex_gacha_rarity_01-2"
     },
     {
-      "path": "gacha_obtain_prize/CommonGlow-2.png",
+      "path": "gacha_obtain_prize/CommonGlow.png",
       "bundleName": "effect_asset/gacha_obtain_prize",
       "sha256": "22fb28a3ba5fce4aa5aa29fcc5785ad146ed1a632813d956ddd920c17904d82b",
       "size": 25040,
       "width": 256,
-      "height": 256
+      "height": 256,
+      "sourceName": "CommonGlow-2"
     },
     {
-      "path": "gacha_obtain_prize/tex_gacha_circle_03-2.png",
+      "path": "gacha_obtain_prize/tex_gacha_circle_03.png",
       "bundleName": "effect_asset/gacha_obtain_prize",
       "sha256": "a4a2be168213308d00f6c1b62f2dc960666db06656012480ef9c811ac336cef5",
       "size": 80792,
       "width": 512,
-      "height": 512
+      "height": 512,
+      "sourceName": "tex_gacha_circle_03-2"
     },
     {
       "path": "gacha_obtain_prize/tex_square_02_.png",
@@ -1473,12 +1488,13 @@
       "height": 72
     },
     {
-      "path": "gacha_obtain_prize/tex_sekai_common_v2_02-2.png",
+      "path": "gacha_obtain_prize/tex_sekai_common_v2_02.png",
       "bundleName": "effect_asset/gacha_obtain_prize",
       "sha256": "3f1371bd81ca0d450af6b720f5276b4cd4e1d949dc19cbec40ef9a7c370a551a",
       "size": 61534,
       "width": 512,
-      "height": 512
+      "height": 512,
+      "sourceName": "tex_sekai_common_v2_02-2"
     },
     {
       "path": "gacha_obtain_prize/tex_gacha_grad_01-2.png",
@@ -1497,20 +1513,22 @@
       "height": 512
     },
     {
-      "path": "lesson/default/tex_lesson_specialtraining_01_texturesheet_add.png",
+      "path": "lesson/default/tex_lesson_specialtraining_01_texturesheet_add-2.png",
       "bundleName": "effect_asset/lesson/default",
       "sha256": "b1f1d9c8282765fe613641debfe56b5e3c697719172a0698b004bcfac4eb369d",
       "size": 10026,
       "width": 203,
-      "height": 184
+      "height": 184,
+      "sourceName": "tex_lesson_specialtraining_01_texturesheet_add"
     },
     {
-      "path": "lesson/default/tex_lesson_specialtraining_01_flare.png",
+      "path": "lesson/default/tex_lesson_specialtraining_01_flare-2.png",
       "bundleName": "effect_asset/lesson/default",
       "sha256": "3e54c104c224485f95b5b18d8d8c5578f3707dc1ef308eae9c38177f4dd7dabf",
       "size": 1376243,
       "width": 2000,
-      "height": 2000
+      "height": 2000,
+      "sourceName": "tex_lesson_specialtraining_01_flare"
     },
     {
       "path": "lesson/default/tex_lesson_specialtraining_01_glow_add.png",
@@ -1529,20 +1547,22 @@
       "height": 128
     },
     {
-      "path": "lesson/default/tex_lesson_specialtraining_01_flare-2.png",
+      "path": "lesson/default/tex_lesson_specialtraining_01_flare.png",
       "bundleName": "effect_asset/lesson/default",
       "sha256": "c92afd266621fc2aeec99b6ec9eb194325b61ae7166e0fc81a66323175c1bed4",
       "size": 1192593,
       "width": 2000,
-      "height": 2000
+      "height": 2000,
+      "sourceName": "tex_lesson_specialtraining_01_flare-2"
     },
     {
-      "path": "lesson/default/tex_lesson_specialtraining_01_texturesheet_add-2.png",
+      "path": "lesson/default/tex_lesson_specialtraining_01_texturesheet_add.png",
       "bundleName": "effect_asset/lesson/default",
       "sha256": "8874836f9449c4a24b4bc6f101c68a4b45145fc8ef8a282bad84abd4bb4611af",
       "size": 12553,
       "width": 240,
-      "height": 240
+      "height": 240,
+      "sourceName": "tex_lesson_specialtraining_01_texturesheet_add-2"
     },
     {
       "path": "lesson/default/tex_sekai_03.png",
@@ -1633,12 +1653,13 @@
       "height": 576
     },
     {
-      "path": "live/cutin/default/tex_cutin_mask_l.png",
+      "path": "live/cutin/default/tex_cutin_mask_l-2.png",
       "bundleName": "effect_asset/live/cutin/default",
       "sha256": "deb2e67dfdbc037c5a5715104c72e2e4b919fe509b0a675868556b757b4fba50",
       "size": 16462,
       "width": 904,
-      "height": 661
+      "height": 661,
+      "sourceName": "tex_cutin_mask_l"
     },
     {
       "path": "live/cutin/default/tex_CutIn_line_01.png",
@@ -1657,12 +1678,13 @@
       "height": 32
     },
     {
-      "path": "live/cutin/default/tex_cutin_mask_l-2.png",
+      "path": "live/cutin/default/tex_cutin_mask_l.png",
       "bundleName": "effect_asset/live/cutin/default",
       "sha256": "9476ddc0f3bdc8a8eb3470d3237f5ee2a7c7f82148dba409758c75d4bce84850",
       "size": 16588,
       "width": 904,
-      "height": 664
+      "height": 664,
+      "sourceName": "tex_cutin_mask_l-2"
     },
     {
       "path": "live/cutin/default/tex_common_white_01-2.png",
@@ -1729,12 +1751,13 @@
       "height": 576
     },
     {
-      "path": "live/fever/0/V.png",
+      "path": "live/fever/0/V_tex_fever_v2.png",
       "bundleName": "effect_asset/live/fever/0",
       "sha256": "ad0c30b860de3abca7bf400d228d04d0a1e8f759645d026df2aa5344ef9f26a2",
       "size": 4062,
       "width": 86,
-      "height": 86
+      "height": 86,
+      "sourceName": "V"
     },
     {
       "path": "live/fever/0/tex_fever_Circle_01.png",
@@ -1753,20 +1776,22 @@
       "height": 79
     },
     {
-      "path": "live/fever/0/R.png",
+      "path": "live/fever/0/R_tex_fever_v2.png",
       "bundleName": "effect_asset/live/fever/0",
       "sha256": "305b80c8fab20a559a638794dbc5bf9263be74f9ae06a8fadaac9afc37aa6eb1",
       "size": 4021,
       "width": 103,
-      "height": 86
+      "height": 86,
+      "sourceName": "R"
     },
     {
-      "path": "live/fever/0/R-2.png",
+      "path": "live/fever/0/R_tex_fever_chance_v2.png",
       "bundleName": "effect_asset/live/fever/0",
       "sha256": "b1d78771d9d7addcc7305e12252e8c3a3e184a82cc93a333f035faa3a6f280d8",
       "size": 1711,
       "width": 82,
-      "height": 80
+      "height": 80,
+      "sourceName": "R-2"
     },
     {
       "path": "live/fever/0/tex_ui_common_03.png",
@@ -1785,12 +1810,13 @@
       "height": 128
     },
     {
-      "path": "live/fever/0/Tex_Fever_light_mask.png",
+      "path": "live/fever/0/Tex_Fever_light_mask-2.png",
       "bundleName": "effect_asset/live/fever/0",
       "sha256": "16bf56ded8e99c90bdf2ed88b244389f5932af3f1244d3c9cc4285fdb727d16e",
       "size": 26621,
       "width": 953,
-      "height": 1465
+      "height": 1465,
+      "sourceName": "Tex_Fever_light_mask"
     },
     {
       "path": "live/fever/0/tex_common_tri_01.png",
@@ -1833,12 +1859,13 @@
       "height": 90
     },
     {
-      "path": "live/fever/0/E2.png",
+      "path": "live/fever/0/E2_tex_fever_v2.png",
       "bundleName": "effect_asset/live/fever/0",
       "sha256": "2c0021e26cab5e1247674671c986a3262a2e8fe2e54be15db6e64930249ba024",
       "size": 3081,
       "width": 82,
-      "height": 86
+      "height": 86,
+      "sourceName": "E2"
     },
     {
       "path": "live/fever/0/R1.png",
@@ -1849,12 +1876,13 @@
       "height": 85
     },
     {
-      "path": "live/fever/0/F.png",
+      "path": "live/fever/0/F_tex_fever_v2.png",
       "bundleName": "effect_asset/live/fever/0",
       "sha256": "bfe42090385b5c7ca2634b4fa92e9c8990483d7e573cfa59c9b27289a0840008",
       "size": 2801,
       "width": 96,
-      "height": 86
+      "height": 86,
+      "sourceName": "F"
     },
     {
       "path": "live/fever/0/tex_fever_v2.png",
@@ -1881,12 +1909,13 @@
       "height": 466
     },
     {
-      "path": "live/fever/0/E1.png",
+      "path": "live/fever/0/E1_tex_fever_chance_v2.png",
       "bundleName": "effect_asset/live/fever/0",
       "sha256": "3a507eed109dac3b5de411c2bad85012a3927cd207bd4ad24fe39b968ba69e68",
       "size": 1536,
       "width": 110,
-      "height": 80
+      "height": 80,
+      "sourceName": "E1"
     },
     {
       "path": "live/fever/0/eff_fever_grd.png",
@@ -1905,12 +1934,13 @@
       "height": 384
     },
     {
-      "path": "live/fever/0/tex_fever_flare_01.png",
+      "path": "live/fever/0/tex_fever_flare_01-2.png",
       "bundleName": "effect_asset/live/fever/0",
       "sha256": "b197abeb5ee485648b0831e5fb0221a72701c92450bc41348bdf67f01456efae",
       "size": 72782,
       "width": 478,
-      "height": 182
+      "height": 182,
+      "sourceName": "tex_fever_flare_01"
     },
     {
       "path": "live/fever/0/P.png",
@@ -1929,20 +1959,22 @@
       "height": 89
     },
     {
-      "path": "live/fever/0/V-2.png",
+      "path": "live/fever/0/V_tex_super_fever_v2.png",
       "bundleName": "effect_asset/live/fever/0",
       "sha256": "b66a717fd07b7c4819df73b0204e1d46d697b13f1a9462c3d5f991a35c186be8",
       "size": 4182,
       "width": 85,
-      "height": 85
+      "height": 85,
+      "sourceName": "V-2"
     },
     {
-      "path": "live/fever/0/!.png",
+      "path": "live/fever/0/!_tex_fever_v2.png",
       "bundleName": "effect_asset/live/fever/0",
       "sha256": "fcf599bdf108e0b6450d4e1a70dfaddc3624f21bc6ff6d798c2d303c3a7c8436",
       "size": 2131,
       "width": 59,
-      "height": 86
+      "height": 86,
+      "sourceName": "!"
     },
     {
       "path": "live/fever/0/tex_Fever_light.png",
@@ -1953,12 +1985,13 @@
       "height": 1320
     },
     {
-      "path": "live/fever/0/E2-2.png",
+      "path": "live/fever/0/E2_tex_fever_chance_v2.png",
       "bundleName": "effect_asset/live/fever/0",
       "sha256": "256cac6cf60cc2ad99216d4b3c68ef35b65170a66c01cafeb9dfd6cf05990fbb",
       "size": 1209,
       "width": 91,
-      "height": 80
+      "height": 80,
+      "sourceName": "E2-2"
     },
     {
       "path": "live/fever/0/tex_FeverGauge_light.png",
@@ -1977,20 +2010,22 @@
       "height": 82
     },
     {
-      "path": "live/fever/0/E3.png",
+      "path": "live/fever/0/E3_tex_super_fever_v2.png",
       "bundleName": "effect_asset/live/fever/0",
       "sha256": "be71d853c559a30bfa650417778f2b74ce3ed6651e63db8a3f554668badd544b",
       "size": 3330,
       "width": 107,
-      "height": 85
+      "height": 85,
+      "sourceName": "E3"
     },
     {
-      "path": "live/fever/0/E1-2.png",
+      "path": "live/fever/0/E1_tex_fever_v2.png",
       "bundleName": "effect_asset/live/fever/0",
       "sha256": "cd31d103ae520a6947965285a6a1ed9f299f2c6df53a125a2a09d5e52ac8fea8",
       "size": 3308,
       "width": 87,
-      "height": 86
+      "height": 86,
+      "sourceName": "E1-2"
     },
     {
       "path": "live/fever/0/eff_fever_grd-2.png",
@@ -2017,12 +2052,13 @@
       "height": 86
     },
     {
-      "path": "live/fever/0/E1-3.png",
+      "path": "live/fever/0/E1_tex_super_fever_v2.png",
       "bundleName": "effect_asset/live/fever/0",
       "sha256": "4fe5b107294e6cd95fa7c9f51fef898675fd21541dca218d3e61edc1d6cde162",
       "size": 3333,
       "width": 93,
-      "height": 85
+      "height": 85,
+      "sourceName": "E1-3"
     },
     {
       "path": "live/fever/0/tex_Fever_light-2.png",
@@ -2049,20 +2085,22 @@
       "height": 256
     },
     {
-      "path": "live/fever/0/E3-2.png",
+      "path": "live/fever/0/E3_tex_fever_chance_v2.png",
       "bundleName": "effect_asset/live/fever/0",
       "sha256": "9976994fa872f31682221303b3ca02a8714c88e3edefe2414df5886516e2b534",
       "size": 1545,
       "width": 115,
-      "height": 80
+      "height": 80,
+      "sourceName": "E3-2"
     },
     {
-      "path": "live/fever/0/tex_fever_flare_01-2.png",
+      "path": "live/fever/0/tex_fever_flare_01.png",
       "bundleName": "effect_asset/live/fever/0",
       "sha256": "b31ee4b9a006b065d62e13748cfc34812c87f4c521bad8e1f37141e77c43763b",
       "size": 80743,
       "width": 512,
-      "height": 256
+      "height": 256,
+      "sourceName": "tex_fever_flare_01-2"
     },
     {
       "path": "live/fever/0/tex_Fever_gradation_01.png",
@@ -2073,20 +2111,22 @@
       "height": 256
     },
     {
-      "path": "live/fever/0/F-2.png",
+      "path": "live/fever/0/F_tex_fever_chance_v2.png",
       "bundleName": "effect_asset/live/fever/0",
       "sha256": "9840648c8b4aaf50fcea08f67347557f1ee4b74c370dfe44f94ec69dae41bd4f",
       "size": 1586,
       "width": 117,
-      "height": 80
+      "height": 80,
+      "sourceName": "F-2"
     },
     {
-      "path": "live/fever/0/Tex_Fever_light_mask-2.png",
+      "path": "live/fever/0/Tex_Fever_light_mask.png",
       "bundleName": "effect_asset/live/fever/0",
       "sha256": "8769954ece8f6d0adeed640b0f1ba8a9bb363b883f7d2689b5113d61fe1cdedb",
       "size": 27768,
       "width": 1016,
-      "height": 1500
+      "height": 1500,
+      "sourceName": "Tex_Fever_light_mask-2"
     },
     {
       "path": "live/fever/0/tex_ui_common_03-2.png",
@@ -2097,20 +2137,22 @@
       "height": 512
     },
     {
-      "path": "live/fever/0/!-2.png",
+      "path": "live/fever/0/!_tex_fever_chance_v2.png",
       "bundleName": "effect_asset/live/fever/0",
       "sha256": "fe51e8681b961632fc23aa1b2fc6ea188866258ec7c6acd546550963e0f68204",
       "size": 1556,
       "width": 84,
-      "height": 82
+      "height": 82,
+      "sourceName": "!-2"
     },
     {
-      "path": "live/fever/0/V-3.png",
+      "path": "live/fever/0/V_tex_fever_chance_v2.png",
       "bundleName": "effect_asset/live/fever/0",
       "sha256": "bff785d558f118cf700d1c2faa48c9982e8ecd4f2fc1add4ee71a243e8ec9136",
       "size": 1804,
       "width": 91,
-      "height": 80
+      "height": 80,
+      "sourceName": "V-3"
     },
     {
       "path": "live/fever/0/R2.png",
@@ -2129,12 +2171,13 @@
       "height": 28
     },
     {
-      "path": "live/fever/0/E2-3.png",
+      "path": "live/fever/0/E2_tex_super_fever_v2.png",
       "bundleName": "effect_asset/live/fever/0",
       "sha256": "a54717bd817ff45c1c899517072df76002dc4094fe444a0ddc74aa3aed2ef8c4",
       "size": 3320,
       "width": 85,
-      "height": 85
+      "height": 85,
+      "sourceName": "E2-3"
     },
     {
       "path": "live/fever/0/effect_fever_ gradation.png",
@@ -2161,12 +2204,13 @@
       "height": 128
     },
     {
-      "path": "live/fever/0/F-3.png",
+      "path": "live/fever/0/F_tex_super_fever_v2.png",
       "bundleName": "effect_asset/live/fever/0",
       "sha256": "86391628cf8702a457fc61437b96c08ca81516e1b099463377df4a4f26d0f592",
       "size": 2372,
       "width": 65,
-      "height": 85
+      "height": 85,
+      "sourceName": "F-3"
     },
     {
       "path": "live/fever/0/N.png",
@@ -2177,12 +2221,13 @@
       "height": 80
     },
     {
-      "path": "live/fever/1/!.png",
+      "path": "live/fever/1/!_tex_fever_chance_v2.png",
       "bundleName": "effect_asset/live/fever/1",
       "sha256": "fe51e8681b961632fc23aa1b2fc6ea188866258ec7c6acd546550963e0f68204",
       "size": 1556,
       "width": 84,
-      "height": 82
+      "height": 82,
+      "sourceName": "!"
     },
     {
       "path": "live/fever/1/Tex_Fever_light_mask.png",
@@ -2193,12 +2238,13 @@
       "height": 1500
     },
     {
-      "path": "live/fever/1/E3.png",
+      "path": "live/fever/1/E3_tex_super_fever_v2.png",
       "bundleName": "effect_asset/live/fever/1",
       "sha256": "be71d853c559a30bfa650417778f2b74ce3ed6651e63db8a3f554668badd544b",
       "size": 3330,
       "width": 107,
-      "height": 85
+      "height": 85,
+      "sourceName": "E3"
     },
     {
       "path": "live/fever/1/tex_Fever_gradation_01.png",
@@ -2225,12 +2271,13 @@
       "height": 80
     },
     {
-      "path": "live/fever/1/tex_fever_flare_01.png",
+      "path": "live/fever/1/tex_fever_flare_01-2.png",
       "bundleName": "effect_asset/live/fever/1",
       "sha256": "b197abeb5ee485648b0831e5fb0221a72701c92450bc41348bdf67f01456efae",
       "size": 72782,
       "width": 478,
-      "height": 182
+      "height": 182,
+      "sourceName": "tex_fever_flare_01"
     },
     {
       "path": "live/fever/1/P.png",
@@ -2249,12 +2296,13 @@
       "height": 1311
     },
     {
-      "path": "live/fever/1/E1.png",
+      "path": "live/fever/1/E1_tex_super_fever_v2.png",
       "bundleName": "effect_asset/live/fever/1",
       "sha256": "4fe5b107294e6cd95fa7c9f51fef898675fd21541dca218d3e61edc1d6cde162",
       "size": 3333,
       "width": 93,
-      "height": 85
+      "height": 85,
+      "sourceName": "E1"
     },
     {
       "path": "live/fever/1/R2.png",
@@ -2281,12 +2329,13 @@
       "height": 79
     },
     {
-      "path": "live/fever/1/E1-2.png",
+      "path": "live/fever/1/E1_tex_fever_chance_v2.png",
       "bundleName": "effect_asset/live/fever/1",
       "sha256": "3a507eed109dac3b5de411c2bad85012a3927cd207bd4ad24fe39b968ba69e68",
       "size": 1536,
       "width": 110,
-      "height": 80
+      "height": 80,
+      "sourceName": "E1-2"
     },
     {
       "path": "live/fever/1/U.png",
@@ -2329,12 +2378,13 @@
       "height": 128
     },
     {
-      "path": "live/fever/1/F.png",
+      "path": "live/fever/1/F_tex_super_fever_v2.png",
       "bundleName": "effect_asset/live/fever/1",
       "sha256": "86391628cf8702a457fc61437b96c08ca81516e1b099463377df4a4f26d0f592",
       "size": 2372,
       "width": 65,
-      "height": 85
+      "height": 85,
+      "sourceName": "F"
     },
     {
       "path": "live/fever/1/Tex_Fever_light_mask-2.png",
@@ -2353,12 +2403,13 @@
       "height": 512
     },
     {
-      "path": "live/fever/1/tex_fever_flare_01-2.png",
+      "path": "live/fever/1/tex_fever_flare_01.png",
       "bundleName": "effect_asset/live/fever/1",
       "sha256": "b31ee4b9a006b065d62e13748cfc34812c87f4c521bad8e1f37141e77c43763b",
       "size": 80743,
       "width": 512,
-      "height": 256
+      "height": 256,
+      "sourceName": "tex_fever_flare_01-2"
     },
     {
       "path": "live/fever/1/tex_super_fever_v2.png",
@@ -2369,12 +2420,13 @@
       "height": 384
     },
     {
-      "path": "live/fever/1/E2.png",
+      "path": "live/fever/1/E2_tex_super_fever_v2.png",
       "bundleName": "effect_asset/live/fever/1",
       "sha256": "a54717bd817ff45c1c899517072df76002dc4094fe444a0ddc74aa3aed2ef8c4",
       "size": 3320,
       "width": 85,
-      "height": 85
+      "height": 85,
+      "sourceName": "E2"
     },
     {
       "path": "live/fever/1/tex_FeverGauge_light.png",
@@ -2393,12 +2445,13 @@
       "height": 85
     },
     {
-      "path": "live/fever/1/R.png",
+      "path": "live/fever/1/R_tex_fever_v2.png",
       "bundleName": "effect_asset/live/fever/1",
       "sha256": "305b80c8fab20a559a638794dbc5bf9263be74f9ae06a8fadaac9afc37aa6eb1",
       "size": 4021,
       "width": 103,
-      "height": 86
+      "height": 86,
+      "sourceName": "R"
     },
     {
       "path": "live/fever/1/tex_FeverGauge_color_03.png",
@@ -2409,12 +2462,13 @@
       "height": 256
     },
     {
-      "path": "live/fever/1/V.png",
+      "path": "live/fever/1/V_tex_super_fever_v2.png",
       "bundleName": "effect_asset/live/fever/1",
       "sha256": "b66a717fd07b7c4819df73b0204e1d46d697b13f1a9462c3d5f991a35c186be8",
       "size": 4182,
       "width": 85,
-      "height": 85
+      "height": 85,
+      "sourceName": "V"
     },
     {
       "path": "live/fever/1/eff_feverSuper_grd-2.png",
@@ -2425,12 +2479,13 @@
       "height": 128
     },
     {
-      "path": "live/fever/1/V-2.png",
+      "path": "live/fever/1/V_tex_fever_v2.png",
       "bundleName": "effect_asset/live/fever/1",
       "sha256": "ad0c30b860de3abca7bf400d228d04d0a1e8f759645d026df2aa5344ef9f26a2",
       "size": 4062,
       "width": 86,
-      "height": 86
+      "height": 86,
+      "sourceName": "V-2"
     },
     {
       "path": "live/fever/1/effect_feverchance_02.png",
@@ -2441,28 +2496,31 @@
       "height": 28
     },
     {
-      "path": "live/fever/1/F-2.png",
+      "path": "live/fever/1/F_tex_fever_chance_v2.png",
       "bundleName": "effect_asset/live/fever/1",
       "sha256": "9840648c8b4aaf50fcea08f67347557f1ee4b74c370dfe44f94ec69dae41bd4f",
       "size": 1586,
       "width": 117,
-      "height": 80
+      "height": 80,
+      "sourceName": "F-2"
     },
     {
-      "path": "live/fever/1/E1-3.png",
+      "path": "live/fever/1/E1_tex_fever_v2.png",
       "bundleName": "effect_asset/live/fever/1",
       "sha256": "cd31d103ae520a6947965285a6a1ed9f299f2c6df53a125a2a09d5e52ac8fea8",
       "size": 3308,
       "width": 87,
-      "height": 86
+      "height": 86,
+      "sourceName": "E1-3"
     },
     {
-      "path": "live/fever/1/V-3.png",
+      "path": "live/fever/1/V_tex_fever_chance_v2.png",
       "bundleName": "effect_asset/live/fever/1",
       "sha256": "bff785d558f118cf700d1c2faa48c9982e8ecd4f2fc1add4ee71a243e8ec9136",
       "size": 1804,
       "width": 91,
-      "height": 80
+      "height": 80,
+      "sourceName": "V-3"
     },
     {
       "path": "live/fever/1/tex_fever_v2.png",
@@ -2473,12 +2531,13 @@
       "height": 256
     },
     {
-      "path": "live/fever/1/F-3.png",
+      "path": "live/fever/1/F_tex_fever_v2.png",
       "bundleName": "effect_asset/live/fever/1",
       "sha256": "bfe42090385b5c7ca2634b4fa92e9c8990483d7e573cfa59c9b27289a0840008",
       "size": 2801,
       "width": 96,
-      "height": 86
+      "height": 86,
+      "sourceName": "F-3"
     },
     {
       "path": "live/fever/1/S.png",
@@ -2489,12 +2548,13 @@
       "height": 90
     },
     {
-      "path": "live/fever/1/E2-2.png",
+      "path": "live/fever/1/E2_tex_fever_v2.png",
       "bundleName": "effect_asset/live/fever/1",
       "sha256": "2c0021e26cab5e1247674671c986a3262a2e8fe2e54be15db6e64930249ba024",
       "size": 3081,
       "width": 82,
-      "height": 86
+      "height": 86,
+      "sourceName": "E2-2"
     },
     {
       "path": "live/fever/1/tex_ui_common_03-2.png",
@@ -2521,12 +2581,13 @@
       "height": 64
     },
     {
-      "path": "live/fever/1/R-2.png",
+      "path": "live/fever/1/R_tex_fever_chance_v2.png",
       "bundleName": "effect_asset/live/fever/1",
       "sha256": "b1d78771d9d7addcc7305e12252e8c3a3e184a82cc93a333f035faa3a6f280d8",
       "size": 1711,
       "width": 82,
-      "height": 80
+      "height": 80,
+      "sourceName": "R-2"
     },
     {
       "path": "live/fever/1/tex_FeverGauge_flash.png",
@@ -2569,20 +2630,22 @@
       "height": 384
     },
     {
-      "path": "live/fever/1/E3-2.png",
+      "path": "live/fever/1/E3_tex_fever_chance_v2.png",
       "bundleName": "effect_asset/live/fever/1",
       "sha256": "9976994fa872f31682221303b3ca02a8714c88e3edefe2414df5886516e2b534",
       "size": 1545,
       "width": 115,
-      "height": 80
+      "height": 80,
+      "sourceName": "E3-2"
     },
     {
-      "path": "live/fever/1/E2-3.png",
+      "path": "live/fever/1/E2_tex_fever_chance_v2.png",
       "bundleName": "effect_asset/live/fever/1",
       "sha256": "256cac6cf60cc2ad99216d4b3c68ef35b65170a66c01cafeb9dfd6cf05990fbb",
       "size": 1209,
       "width": 91,
-      "height": 80
+      "height": 80,
+      "sourceName": "E2-3"
     },
     {
       "path": "live/fever/1/eff_fever_grd-2.png",
@@ -2617,12 +2680,13 @@
       "height": 28
     },
     {
-      "path": "live/fever/1/!-2.png",
+      "path": "live/fever/1/!_tex_fever_v2.png",
       "bundleName": "effect_asset/live/fever/1",
       "sha256": "fcf599bdf108e0b6450d4e1a70dfaddc3624f21bc6ff6d798c2d303c3a7c8436",
       "size": 2131,
       "width": 59,
-      "height": 86
+      "height": 86,
+      "sourceName": "!-2"
     },
     {
       "path": "live/result/default/txt_livefailed_line_dgr.png",
@@ -2665,28 +2729,31 @@
       "height": 182
     },
     {
-      "path": "live/result/default/LIVE-CLEAR_plain_2.png",
+      "path": "live/result/default/LIVE-CLEAR_plain_2_LIVE-CLEAR_plain.png",
       "bundleName": "effect_asset/live/result/default",
       "sha256": "06ea7af84fcf107a2e9d8752075399d6365810d93bcf34a73a2424f3b5ec1d8e",
       "size": 8760,
       "width": 144,
-      "height": 167
+      "height": 167,
+      "sourceName": "LIVE-CLEAR_plain_2"
     },
     {
-      "path": "live/result/default/LIVE-CLEAR_plain_5.png",
+      "path": "live/result/default/LIVE-CLEAR_plain_5_LIVE-CLEAR_plain.png",
       "bundleName": "effect_asset/live/result/default",
       "sha256": "7e45bb632fe37ea5275873e6d8952ec8416ecda67c0f4fdc6a2bb0f391c40c33",
       "size": 2383,
       "width": 111,
-      "height": 167
+      "height": 167,
+      "sourceName": "LIVE-CLEAR_plain_5"
     },
     {
-      "path": "live/result/default/LIVE-CLEAR_plain_4.png",
+      "path": "live/result/default/LIVE-CLEAR_plain_4_LIVE-CLEAR_plain.png",
       "bundleName": "effect_asset/live/result/default",
       "sha256": "c3708f0fb6c0130cdd79f75c5a51643d69c945c79e21aa9b411b900f44ad580f",
       "size": 10328,
       "width": 140,
-      "height": 175
+      "height": 175,
+      "sourceName": "LIVE-CLEAR_plain_4"
     },
     {
       "path": "live/result/default/LIVE-FINISH_6.png",
@@ -2697,12 +2764,13 @@
       "height": 174
     },
     {
-      "path": "live/result/default/LIVE-CLEAR_plain_3.png",
+      "path": "live/result/default/LIVE-CLEAR_plain_3_LIVE-CLEAR_plain.png",
       "bundleName": "effect_asset/live/result/default",
       "sha256": "70136c8c8a6098b442afcb5713e2b32525c3771c79b3108fa65005e88d62c432",
       "size": 3016,
       "width": 120,
-      "height": 167
+      "height": 167,
+      "sourceName": "LIVE-CLEAR_plain_3"
     },
     {
       "path": "live/result/default/txt_livefinish_line_dgr.png",
@@ -2745,12 +2813,13 @@
       "height": 174
     },
     {
-      "path": "live/result/default/LIVE-CLEAR_plain_5-2.png",
+      "path": "live/result/default/LIVE-CLEAR_plain_5_LIVE-CLEAR.png",
       "bundleName": "effect_asset/live/result/default",
       "sha256": "255dfb46ebc56eadc0a8a3d8dfdcf9da92fde72cfe4273cc33aa8cfc6626c492",
       "size": 1191,
       "width": 106,
-      "height": 174
+      "height": 174,
+      "sourceName": "LIVE-CLEAR_plain_5-2"
     },
     {
       "path": "live/result/default/tex_kira_v2_01.png",
@@ -2761,12 +2830,13 @@
       "height": 16
     },
     {
-      "path": "live/result/default/txt_liveclear_line_dgr.png",
+      "path": "live/result/default/txt_liveclear_line_dgr-2.png",
       "bundleName": "effect_asset/live/result/default",
       "sha256": "ba84c84fd5ae624e63163ed3c6aacef4a7d2850a3b0a13f502c608908994fe06",
       "size": 19360,
       "width": 1220,
-      "height": 166
+      "height": 166,
+      "sourceName": "txt_liveclear_line_dgr"
     },
     {
       "path": "live/result/default/E.png",
@@ -2785,12 +2855,13 @@
       "height": 178
     },
     {
-      "path": "live/result/default/LIVE-CLEAR_plain_9.png",
+      "path": "live/result/default/LIVE-CLEAR_plain_9_LIVE-CLEAR.png",
       "bundleName": "effect_asset/live/result/default",
       "sha256": "59520ae4c7a7c9040dcf4146687b9e6eb737b60e8844046b736aaa46e8381816",
       "size": 2115,
       "width": 42,
-      "height": 174
+      "height": 174,
+      "sourceName": "LIVE-CLEAR_plain_9"
     },
     {
       "path": "live/result/default/LIVE-FINISH_7.png",
@@ -2801,12 +2872,13 @@
       "height": 174
     },
     {
-      "path": "live/result/default/LIVE-CLEAR_plain_6.png",
+      "path": "live/result/default/LIVE-CLEAR_plain_6_LIVE-CLEAR_plain.png",
       "bundleName": "effect_asset/live/result/default",
       "sha256": "603841209004e876af325922a1235f6a8402253985c5e7f7582e031ed5a2aa1a",
       "size": 2955,
       "width": 120,
-      "height": 167
+      "height": 167,
+      "sourceName": "LIVE-CLEAR_plain_6"
     },
     {
       "path": "live/result/default/txt_livefailed_line_dgr-2.png",
@@ -2825,36 +2897,40 @@
       "height": 174
     },
     {
-      "path": "live/result/default/F.png",
+      "path": "live/result/default/F_ALL-PERFECT.png",
       "bundleName": "effect_asset/live/result/default",
       "sha256": "2b0526226a85f59314cedfc7b969bd2268811cc9a362662174fda5eaa2a8dfa4",
       "size": 1610,
       "width": 108,
-      "height": 182
+      "height": 182,
+      "sourceName": "F"
     },
     {
-      "path": "live/result/default/LIVE-CLEAR_plain_4-2.png",
+      "path": "live/result/default/LIVE-CLEAR_plain_4_LIVE-CLEAR.png",
       "bundleName": "effect_asset/live/result/default",
       "sha256": "de4c55e99996fcdc1f399a25ec86286ffbb0d046d0d34ee418c3ffe17d47364f",
       "size": 9014,
       "width": 136,
-      "height": 182
+      "height": 182,
+      "sourceName": "LIVE-CLEAR_plain_4-2"
     },
     {
-      "path": "live/result/default/tex_fullcombo_flare.png",
+      "path": "live/result/default/tex_fullcombo_flare-2.png",
       "bundleName": "effect_asset/live/result/default",
       "sha256": "4732db6f51dc77ee3e892689945951f2d281f6752ca6874b80e36a58a6ab7b40",
       "size": 161441,
       "width": 1544,
-      "height": 339
+      "height": 339,
+      "sourceName": "tex_fullcombo_flare"
     },
     {
-      "path": "live/result/default/C.png",
+      "path": "live/result/default/C_FULL-COMBO.png",
       "bundleName": "effect_asset/live/result/default",
       "sha256": "13817460085731fd26068a87840e048f5d9a52e28d57b58ecf0a75216e18e4fd",
       "size": 9008,
       "width": 136,
-      "height": 182
+      "height": 182,
+      "sourceName": "C"
     },
     {
       "path": "live/result/default/LIVE-FINISH_1.png",
@@ -2881,12 +2957,13 @@
       "height": 182
     },
     {
-      "path": "live/result/default/LIVE-CLEAR_plain_2-2.png",
+      "path": "live/result/default/LIVE-CLEAR_plain_2_LIVE-CLEAR.png",
       "bundleName": "effect_asset/live/result/default",
       "sha256": "b51fd0c4bbc415afed5267359af1c9619b217c19abef3ec2eb738028837cd073",
       "size": 7249,
       "width": 146,
-      "height": 174
+      "height": 174,
+      "sourceName": "LIVE-CLEAR_plain_2-2"
     },
     {
       "path": "live/result/default/LIVE-FINISH.png",
@@ -2905,12 +2982,13 @@
       "height": 174
     },
     {
-      "path": "live/result/default/A.png",
+      "path": "live/result/default/A_FAILED.png",
       "bundleName": "effect_asset/live/result/default",
       "sha256": "53564beb81a59958f9c546ccfd0ba03f61aced861ea48d779fcf2196d35928ff",
       "size": 3028,
       "width": 130,
-      "height": 142
+      "height": 142,
+      "sourceName": "A"
     },
     {
       "path": "live/result/default/FAILED_0.png",
@@ -2921,12 +2999,13 @@
       "height": 174
     },
     {
-      "path": "live/result/default/LIVE-CLEAR_plain_1.png",
+      "path": "live/result/default/LIVE-CLEAR_plain_1_LIVE-CLEAR_plain.png",
       "bundleName": "effect_asset/live/result/default",
       "sha256": "5fae69ddff3b067fa9b9c10d13eeddb56a1988e854a9303e06a1ac6c828c329d",
       "size": 1304,
       "width": 43,
-      "height": 167
+      "height": 167,
+      "sourceName": "LIVE-CLEAR_plain_1"
     },
     {
       "path": "live/result/default/P.png",
@@ -2961,12 +3040,13 @@
       "height": 174
     },
     {
-      "path": "live/result/default/txt_allperfect_line_dgr.png",
+      "path": "live/result/default/txt_allperfect_line_dgr-2.png",
       "bundleName": "effect_asset/live/result/default",
       "sha256": "cd4e058ea352beeac953969a36e98da4a7cf9b4b3fb5bef210ea663da26dd065",
       "size": 19445,
       "width": 1431,
-      "height": 169
+      "height": 169,
+      "sourceName": "txt_allperfect_line_dgr"
     },
     {
       "path": "live/result/default/ALL-PERFECT.png",
@@ -2985,20 +3065,22 @@
       "height": 182
     },
     {
-      "path": "live/result/default/tex_flash_v2_01.png",
+      "path": "live/result/default/tex_flash_v2_01-2.png",
       "bundleName": "effect_asset/live/result/default",
       "sha256": "98c2c7b8acb87f9749c5fb7e0b7bdab73ebb057cbd496d4cabc2f7250adfc193",
       "size": 55971,
       "width": 887,
-      "height": 502
+      "height": 502,
+      "sourceName": "tex_flash_v2_01"
     },
     {
-      "path": "live/result/default/tex_clear_flare.png",
+      "path": "live/result/default/tex_clear_flare-2.png",
       "bundleName": "effect_asset/live/result/default",
       "sha256": "0ffc175671620df2a8728e71a9b7110b52463e673562d78f9197cc268bb4c467",
       "size": 136285,
       "width": 1293,
-      "height": 237
+      "height": 237,
+      "sourceName": "tex_clear_flare"
     },
     {
       "path": "live/result/default/R.png",
@@ -3009,12 +3091,13 @@
       "height": 182
     },
     {
-      "path": "live/result/default/A-2.png",
+      "path": "live/result/default/A_ALL-PERFECT.png",
       "bundleName": "effect_asset/live/result/default",
       "sha256": "ba8842348b98fb5fdb9a7a2787e148ddb8c5b1bb5c0d38e26bb77da9f0220be5",
       "size": 5069,
       "width": 168,
-      "height": 182
+      "height": 182,
+      "sourceName": "A-2"
     },
     {
       "path": "live/result/default/tex_common_flare_02.png",
@@ -3049,12 +3132,13 @@
       "height": 174
     },
     {
-      "path": "live/result/default/LIVE-CLEAR.png",
+      "path": "live/result/default/LIVE-CLEAR-2.png",
       "bundleName": "effect_asset/live/result/default",
       "sha256": "f2072c6e75f368379f61c5bdb61b4ab3fc6f2527a629b703a71b2edb5966075e",
       "size": 35274,
       "width": 1236,
-      "height": 182
+      "height": 182,
+      "sourceName": "LIVE-CLEAR"
     },
     {
       "path": "live/result/default/tex_common_white_02.png",
@@ -3073,12 +3157,13 @@
       "height": 182
     },
     {
-      "path": "live/result/default/txt_allperfect_line_dgr-2.png",
+      "path": "live/result/default/txt_allperfect_line_dgr.png",
       "bundleName": "effect_asset/live/result/default",
       "sha256": "f22591156d36b6be9c001262f390b41ffbe8264d4ee2b496ff6d757bcdf90bcf",
       "size": 18525,
       "width": 1444,
-      "height": 182
+      "height": 182,
+      "sourceName": "txt_allperfect_line_dgr-2"
     },
     {
       "path": "live/result/default/tex_finish_flare.png",
@@ -3089,12 +3174,13 @@
       "height": 320
     },
     {
-      "path": "live/result/default/LIVE-CLEAR_plain_6-2.png",
+      "path": "live/result/default/LIVE-CLEAR_plain_6_LIVE-CLEAR.png",
       "bundleName": "effect_asset/live/result/default",
       "sha256": "2dd6c0c80d6d1d108378c733f271ba244287d16e846008d70026387c484989d7",
       "size": 1869,
       "width": 116,
-      "height": 174
+      "height": 174,
+      "sourceName": "LIVE-CLEAR_plain_6-2"
     },
     {
       "path": "live/result/default/tex_allperfect_flare-2.png",
@@ -3105,20 +3191,22 @@
       "height": 504
     },
     {
-      "path": "live/result/default/tex_clear_flare-2.png",
+      "path": "live/result/default/tex_clear_flare.png",
       "bundleName": "effect_asset/live/result/default",
       "sha256": "19e8c3179181ba5dfe3f73f4a904bbaeefdf3a33e44cf200e32f82fe6887bdb0",
       "size": 141038,
       "width": 1400,
-      "height": 320
+      "height": 320,
+      "sourceName": "tex_clear_flare-2"
     },
     {
-      "path": "live/result/default/LIVE-CLEAR_plain_7.png",
+      "path": "live/result/default/LIVE-CLEAR_plain_7_LIVE-CLEAR_plain.png",
       "bundleName": "effect_asset/live/result/default",
       "sha256": "fe8ab51a805158881f55e23fc023992941e30a484282622013fb8705e4f7d19e",
       "size": 8883,
       "width": 151,
-      "height": 167
+      "height": 167,
+      "sourceName": "LIVE-CLEAR_plain_7"
     },
     {
       "path": "live/result/default/.2.png",
@@ -3161,36 +3249,40 @@
       "height": 213
     },
     {
-      "path": "live/result/default/LIVE-CLEAR_plain_9-2.png",
+      "path": "live/result/default/LIVE-CLEAR_plain_9_LIVE-CLEAR_plain.png",
       "bundleName": "effect_asset/live/result/default",
       "sha256": "432154feb96d998db9cd55c106d9527799d1d9653a9f394a60c6f41f100b68f5",
       "size": 4481,
       "width": 62,
-      "height": 167
+      "height": 167,
+      "sourceName": "LIVE-CLEAR_plain_9-2"
     },
     {
-      "path": "live/result/default/LIVE-CLEAR-2.png",
+      "path": "live/result/default/LIVE-CLEAR.png",
       "bundleName": "effect_asset/live/result/default",
       "sha256": "d160a2b7d887e0933764035e0f7905ea055cf4ee8a18b2bb3e78c5ab44a9dd14",
       "size": 35678,
       "width": 1236,
-      "height": 182
+      "height": 182,
+      "sourceName": "LIVE-CLEAR-2"
     },
     {
-      "path": "live/result/default/LIVE-CLEAR_plain_0.png",
+      "path": "live/result/default/LIVE-CLEAR_plain_0_LIVE-CLEAR.png",
       "bundleName": "effect_asset/live/result/default",
       "sha256": "e46835a652de3970b2266cac6a3c940b317122303074d71b521e71a56cb7c3ca",
       "size": 1272,
       "width": 108,
-      "height": 174
+      "height": 174,
+      "sourceName": "LIVE-CLEAR_plain_0"
     },
     {
-      "path": "live/result/default/L2.png",
+      "path": "live/result/default/L2_ALL-PERFECT.png",
       "bundleName": "effect_asset/live/result/default",
       "sha256": "1d19fd863f8fec7071ad1f4eabce71a519a2c69063c67bed3646e95ab8d67065",
       "size": 1295,
       "width": 106,
-      "height": 182
+      "height": 182,
+      "sourceName": "L2"
     },
     {
       "path": "live/result/default/LIVE-FINISH_4.png",
@@ -3201,36 +3293,40 @@
       "height": 174
     },
     {
-      "path": "live/result/default/L2-2.png",
+      "path": "live/result/default/L2_FULL-COMBO.png",
       "bundleName": "effect_asset/live/result/default",
       "sha256": "9c1c971e13dd61d70fc00e9b306801da58e3158048c1dd1f1ed3bd22db7cf490",
       "size": 1256,
       "width": 106,
-      "height": 174
+      "height": 174,
+      "sourceName": "L2-2"
     },
     {
-      "path": "live/result/default/tex_flash_v2_01-2.png",
+      "path": "live/result/default/tex_flash_v2_01.png",
       "bundleName": "effect_asset/live/result/default",
       "sha256": "720764b0aa8d2a3286edc23232576797d102d1656d6344f8cbfe9cfd12aad047",
       "size": 55894,
       "width": 960,
-      "height": 540
+      "height": 540,
+      "sourceName": "tex_flash_v2_01-2"
     },
     {
-      "path": "live/result/default/F-2.png",
+      "path": "live/result/default/F_FAILED.png",
       "bundleName": "effect_asset/live/result/default",
       "sha256": "239cfd0e40ea0ae4c507c2f95615dc0df17767d30792981bdcdb27867137f635",
       "size": 752,
       "width": 96,
-      "height": 142
+      "height": 142,
+      "sourceName": "F-2"
     },
     {
-      "path": "live/result/default/tex_fullcombo_flare-2.png",
+      "path": "live/result/default/tex_fullcombo_flare.png",
       "bundleName": "effect_asset/live/result/default",
       "sha256": "af54a36e226c62f48a12918d393f964db92feb588997c191f6777771ff1d5fe7",
       "size": 161544,
       "width": 1600,
-      "height": 384
+      "height": 384,
+      "sourceName": "tex_fullcombo_flare-2"
     },
     {
       "path": "live/result/default/LIVE-FINISH_5.png",
@@ -3249,20 +3345,22 @@
       "height": 182
     },
     {
-      "path": "live/result/default/C-2.png",
+      "path": "live/result/default/C_ALL-PERFECT.png",
       "bundleName": "effect_asset/live/result/default",
       "sha256": "e02c45fe6e137fc9e6945b7865370d7df4b8236cad7084c6884d5cebed2a5554",
       "size": 6912,
       "width": 136,
-      "height": 182
+      "height": 182,
+      "sourceName": "C-2"
     },
     {
-      "path": "live/result/default/LIVE-CLEAR_plain_3-2.png",
+      "path": "live/result/default/LIVE-CLEAR_plain_3_LIVE-CLEAR.png",
       "bundleName": "effect_asset/live/result/default",
       "sha256": "4494c5ab43cd3ca189ee05867785660f40a4caa9f998c794043cd150926883ea",
       "size": 1906,
       "width": 118,
-      "height": 174
+      "height": 174,
+      "sourceName": "LIVE-CLEAR_plain_3-2"
     },
     {
       "path": "live/result/default/tex_common_Circle_03-2.png",
@@ -3273,12 +3371,13 @@
       "height": 120
     },
     {
-      "path": "live/result/default/L1.png",
+      "path": "live/result/default/L1_ALL-PERFECT.png",
       "bundleName": "effect_asset/live/result/default",
       "sha256": "8f6791aad3dda8c883e3585df8bb05b41bf3cb17573c73b8fb44639c2a4fcd78",
       "size": 1396,
       "width": 106,
-      "height": 182
+      "height": 182,
+      "sourceName": "L1"
     },
     {
       "path": "live/result/default/.3.png",
@@ -3289,12 +3388,13 @@
       "height": 40
     },
     {
-      "path": "live/result/default/LIVE-CLEAR_plain_8.png",
+      "path": "live/result/default/LIVE-CLEAR_plain_8_LIVE-CLEAR_plain.png",
       "bundleName": "effect_asset/live/result/default",
       "sha256": "84130de5a682065c2b226f030fc639687913f5a0c7465d691271dc3c3d85128e",
       "size": 7180,
       "width": 130,
-      "height": 167
+      "height": 167,
+      "sourceName": "LIVE-CLEAR_plain_8"
     },
     {
       "path": "live/result/default/D.png",
@@ -3305,12 +3405,13 @@
       "height": 142
     },
     {
-      "path": "live/result/default/F-3.png",
+      "path": "live/result/default/F_FULL-COMBO.png",
       "bundleName": "effect_asset/live/result/default",
       "sha256": "b926d269320c030f02e696c7012b6063296b36a82e6576acbd52e651787d3c14",
       "size": 1599,
       "width": 106,
-      "height": 174
+      "height": 174,
+      "sourceName": "F-3"
     },
     {
       "path": "live/result/default/LIVE-FINISH_9.png",
@@ -3329,12 +3430,13 @@
       "height": 174
     },
     {
-      "path": "live/result/default/txt_liveclear_line_dgr-2.png",
+      "path": "live/result/default/txt_liveclear_line_dgr.png",
       "bundleName": "effect_asset/live/result/default",
       "sha256": "6b49b169fa19ac52363e462bce85ddce6d579a098c0571ebabe8fe6b02fd7bdb",
       "size": 18156,
       "width": 1220,
-      "height": 166
+      "height": 166,
+      "sourceName": "txt_liveclear_line_dgr-2"
     },
     {
       "path": "live/result/default/txt_fullcombo_line_dgr-2.png",
@@ -3361,12 +3463,13 @@
       "height": 182
     },
     {
-      "path": "live/result/default/LIVE-CLEAR_plain_0-2.png",
+      "path": "live/result/default/LIVE-CLEAR_plain_0_LIVE-CLEAR_plain.png",
       "bundleName": "effect_asset/live/result/default",
       "sha256": "592f56e4c132d7303cafecd8bc35513a39c8d56e808fac272d525bf1935ca1da",
       "size": 2305,
       "width": 112,
-      "height": 167
+      "height": 167,
+      "sourceName": "LIVE-CLEAR_plain_0-2"
     },
     {
       "path": "live/result/default/FAILED_3.png",
@@ -3377,12 +3480,13 @@
       "height": 174
     },
     {
-      "path": "live/result/default/LIVE-CLEAR_plain_1-2.png",
+      "path": "live/result/default/LIVE-CLEAR_plain_1_LIVE-CLEAR.png",
       "bundleName": "effect_asset/live/result/default",
       "sha256": "17557f63ad8bfcc654f77c5a3efa507f07feb903bab95765f899b0cb7df18214",
       "size": 631,
       "width": 42,
-      "height": 174
+      "height": 174,
+      "sourceName": "LIVE-CLEAR_plain_1-2"
     },
     {
       "path": "live/result/default/tex_common_flare_02-2.png",
@@ -3401,12 +3505,13 @@
       "height": 32
     },
     {
-      "path": "live/result/default/LIVE-CLEAR_plain_8-2.png",
+      "path": "live/result/default/LIVE-CLEAR_plain_8_LIVE-CLEAR.png",
       "bundleName": "effect_asset/live/result/default",
       "sha256": "f0bd503c4ce75d76b8fe47b26c1e41446f43eab6ef113cb1a6ba64a87071ef59",
       "size": 5640,
       "width": 130,
-      "height": 174
+      "height": 174,
+      "sourceName": "LIVE-CLEAR_plain_8-2"
     },
     {
       "path": "live/result/default/txt_livefinish_line_dgr-2.png",
@@ -3441,20 +3546,22 @@
       "height": 32
     },
     {
-      "path": "live/result/default/L1-2.png",
+      "path": "live/result/default/L1_FULL-COMBO.png",
       "bundleName": "effect_asset/live/result/default",
       "sha256": "9d26a24042601a1624d034c3f6192458115bb5d6aa3f39e19bdb095e4d69c4d8",
       "size": 1212,
       "width": 106,
-      "height": 174
+      "height": 174,
+      "sourceName": "L1-2"
     },
     {
-      "path": "live/result/default/LIVE-CLEAR_plain_7-2.png",
+      "path": "live/result/default/LIVE-CLEAR_plain_7_LIVE-CLEAR.png",
       "bundleName": "effect_asset/live/result/default",
       "sha256": "38c7cc3562a46b6af5740ac960e74578cb1c99c1b3023c5d39c9358f0e3c39c8",
       "size": 5175,
       "width": 154,
-      "height": 174
+      "height": 174,
+      "sourceName": "LIVE-CLEAR_plain_7-2"
     },
     {
       "path": "live/skill/default/scoreGauge.png",
@@ -3505,12 +3612,13 @@
       "height": 256
     },
     {
-      "path": "live/skill/default/effect_judgeLine.png",
+      "path": "live/skill/default/effect_judgeLine-2.png",
       "bundleName": "effect_asset/live/skill/default",
       "sha256": "c0ec10e7fefeadbbe436b31c965fa578a42a87ca79e960619fad7ad5ecb71ae5",
       "size": 9657,
       "width": 1564,
-      "height": 81
+      "height": 81,
+      "sourceName": "effect_judgeLine"
     },
     {
       "path": "live/skill/default/scoreGauge-2.png",
@@ -3529,28 +3637,31 @@
       "height": 148
     },
     {
-      "path": "live/skill/default/tex_effect_judgeLine.png",
+      "path": "live/skill/default/tex_effect_judgeLine-2.png",
       "bundleName": "effect_asset/live/skill/default",
       "sha256": "c0ec10e7fefeadbbe436b31c965fa578a42a87ca79e960619fad7ad5ecb71ae5",
       "size": 9657,
       "width": 1564,
-      "height": 81
+      "height": 81,
+      "sourceName": "tex_effect_judgeLine"
     },
     {
-      "path": "live/skill/default/effect_judgeLine-2.png",
+      "path": "live/skill/default/effect_judgeLine.png",
       "bundleName": "effect_asset/live/skill/default",
       "sha256": "366ad41c46c1c471607559fea448a4a88b81681a003e4d3dd3de7188015c4b44",
       "size": 9823,
       "width": 1564,
-      "height": 116
+      "height": 116,
+      "sourceName": "effect_judgeLine-2"
     },
     {
-      "path": "live/skill/default/Fever_lane_light.png",
+      "path": "live/skill/default/Fever_lane_light-2.png",
       "bundleName": "effect_asset/live/skill/default",
       "sha256": "bf53d8e12d7e7d2d4ebea35e14d3f291661683ef1444ca0540031750637cfe33",
       "size": 162243,
       "width": 1314,
-      "height": 1419
+      "height": 1419,
+      "sourceName": "Fever_lane_light"
     },
     {
       "path": "live/skill/default/Default-ParticleSystem.png",
@@ -3561,12 +3672,13 @@
       "height": 64
     },
     {
-      "path": "live/skill/default/tex_effect_judgeLine-2.png",
+      "path": "live/skill/default/tex_effect_judgeLine.png",
       "bundleName": "effect_asset/live/skill/default",
       "sha256": "366ad41c46c1c471607559fea448a4a88b81681a003e4d3dd3de7188015c4b44",
       "size": 9823,
       "width": 1564,
-      "height": 116
+      "height": 116,
+      "sourceName": "tex_effect_judgeLine-2"
     },
     {
       "path": "live/skill/default/ScoreGauge_light-2.png",
@@ -3577,12 +3689,13 @@
       "height": 208
     },
     {
-      "path": "live/skill/default/LifeGage_Dummy.png",
+      "path": "live/skill/default/LifeGage_Dummy-2.png",
       "bundleName": "effect_asset/live/skill/default",
       "sha256": "b4a476ec46a5fbd64e37eefbcb9649485286654d0c7483b67f1d8e517d31bff8",
       "size": 8132,
       "width": 399,
-      "height": 128
+      "height": 128,
+      "sourceName": "LifeGage_Dummy"
     },
     {
       "path": "live/skill/default/tex_pt_01.png",
@@ -3593,12 +3706,13 @@
       "height": 256
     },
     {
-      "path": "live/skill/default/Fever_lane_light-2.png",
+      "path": "live/skill/default/Fever_lane_light.png",
       "bundleName": "effect_asset/live/skill/default",
       "sha256": "a8dd6ec4c4307435b020e97c69c82620cffabe41bf5bd887f49b9cd9ad15b397",
       "size": 156748,
       "width": 1316,
-      "height": 1420
+      "height": 1420,
+      "sourceName": "Fever_lane_light-2"
     },
     {
       "path": "live/skill/default/LifeGage_Light-2.png",
@@ -3609,12 +3723,13 @@
       "height": 146
     },
     {
-      "path": "live/skill/default/LifeGage_Dummy-2.png",
+      "path": "live/skill/default/LifeGage_Dummy.png",
       "bundleName": "effect_asset/live/skill/default",
       "sha256": "da8d69c585bf59e2e591ef992f81694a9c239788d6978ccd8b70f1fae7540b49",
       "size": 8102,
       "width": 420,
-      "height": 148
+      "height": 148,
+      "sourceName": "LifeGage_Dummy-2"
     },
     {
       "path": "live/solo_transition/tex_smartphone_light.png",
